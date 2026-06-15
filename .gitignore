@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / tooling
+.vscode/
+.idea/
+.mypy_cache/
+.pytest_cache/
+.claude/
+
+# Build artifacts
+.dist/
+dist/
+build/
+*.egg-info/
+
+# Captured data
+*.pcap
+*.log
